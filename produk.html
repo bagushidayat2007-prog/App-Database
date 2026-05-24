@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produk Melt & Bounce</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600;14..32,700&display=swap" rel="stylesheet">
+
+  <link calss="iconlogo" rel="icon" type="image/png" href="logo.jpg">
+  <canvas id="canvas" width="64" height="64" style="display:none;"></canvas>
+
+<script>
+const img = new Image();
+img.src = "logo.jpg";
+
+img.onload = function () {
+    const canvas = document.getElementById("canvas");
+    const ctx = canvas.getContext("2d");
+
+    ctx.beginPath();
+    ctx.arc(32, 32, 32, 0, Math.PI * 2);
+    ctx.closePath();
+    ctx.clip();
+
+    ctx.drawImage(img, 0, 0, 64, 64);
+
+    const url = canvas.toDataURL("image/png");
+
+    const link = document.createElement("link");
+    link.rel = "icon";
+    link.href = url;
+
+    document.head.appendChild(link);
+};
+</script>
+
+</head>
+<body class="container2">
+  <div class="container-navbar">
+    <ul class="ul-navbar">
+      <li class="li-navbar"><a href="index.html" class="a-navbar">🏠 HOME</a></li>
+      <li class="li-navbar"><a href="produk.html" class="a-navbar">🍮 PRODUK</a></li>
+      <li class="li-navbar"><a href="strangota.html" class="a-navbar">👥 STRUKTUR ANGGOTA</a></li>
+      <li class="li-navbar"><a href="VM.html" class="a-navbar">🎯 VISI MISI</a></li>
+    </ul>
+  </div>
+
+  <div class="produk-grid">
+    <!-- Produk Melt -->
+    <div class="produk-card">
+      <div class="divimg">
+        <img src="image copy.png" class="img-content" alt="Pancong Melt">
+      </div>
+      <div style="padding: 1rem 1.5rem 1.8rem;">
+        <h2 class="text1" style="margin: 0 0 0.25rem;">Melt</h2>
+        <p style="color: #F97316; font-weight: 600; margin-bottom: 0.5rem;">Pancong Lumer</p>
+        <div class="div-hrg" style="margin: 0; max-width: 100%;">
+          <h2 class="hrg">Harga :</h2>
+          <p class="menu">1 Toping 8K <br> 2 Toping 12K</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Produk Bounce -->
+    <div class="produk-card">
+      <div class="divimg">
+        <img src="produk.jpg" class="img-content" alt="Minuman Bounce">
+      </div>
+      <div style="padding: 1rem 1.5rem 1.8rem;">
+        <h2 class="text1" style="margin: 0 0 0.25rem;">Bounce</h2>
+        <p style="color: #F97316; font-weight: 600; margin-bottom: 0.5rem;">Jelly Drink</p>
+        <div class="div-hrg" style="margin: 0; max-width: 100%;">
+          <h2 class="hrg">Harga :</h2>
+          <p class="menu">1 Botol 12K <br> Paket Combo: Pancong lumer + minuman jelly 25K</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Modern -->
+  <div class="footer-section">
+    <div>
+      <h3 class="h3-footer">Melt & Bounce</h3>
+      <p class="p-footer">Pancong Lumer & Jelly kekinian.<br>Rasa bahagia setiap gigitan.</p>
+    </div>
+    <div>
+      <h3 class="h3-tc">Tautan cepat</h3>
+      <ul style="list-style: none;">
+        <li class="li-navbar1"><a href="index.html" class="a-navbar1">Beranda</a></li>
+        <li class="li-navbar1"><a href="produk.html" class="a-navbar1">Produk</a></li>
+        <li class="li-navbar1"><a href="strangota.html" class="a-navbar1">Struktur Anggota</a></li>
+        <li class="li-navbar1"><a href="VM.html" class="a-navbar1">Visi Misi</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="h3-footer">Ikuti Kami</h3>
+      <div class="social">
+        <a href="https://www.instagram.com/melt_bounce?igsh=MXFkZ2l5ZWQydmVraQ==" class="a-ig">📷 Instagram @melt_bounce</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

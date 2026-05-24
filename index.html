@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Melt & Bounce | Pancong Lumer & Jelly</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link calss="iconlogo" rel="icon" type="image/png" href="logo.jpg">
+  <canvas id="canvas" width="64" height="64" style="display:none;"></canvas>
+
+<script>
+const img = new Image();
+img.src = "logo.jpg";
+
+img.onload = function () {
+    const canvas = document.getElementById("canvas");
+    const ctx = canvas.getContext("2d");
+
+    ctx.beginPath();
+    ctx.arc(32, 32, 32, 0, Math.PI * 2);
+    ctx.closePath();
+    ctx.clip();
+
+    ctx.drawImage(img, 0, 0, 64, 64);
+
+    const url = canvas.toDataURL("image/png");
+
+    const link = document.createElement("link");
+    link.rel = "icon";
+    link.href = url;
+
+    document.head.appendChild(link);
+};
+</script>
+<body class="container">
+  <!-- Navigation Bar Modern -->
+  <div class="container-navbar">
+    <ul class="ul-navbar">
+      <li class="li-navbar"><a href="index.html" class="a-navbar">🏠 HOME</a></li>
+      <li class="li-navbar"><a href="produk.html" class="a-navbar">🍮 PRODUK</a></li>
+      <li class="li-navbar"><a href="strangota.html" class="a-navbar">👥 STRUKTUR ANGGOTA</a></li>
+      <li class="li-navbar"><a href="VM.html" class="a-navbar">🎯 VISI MISI</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <main style="max-width: 1100px; margin: 0 auto; padding: 1rem;">
+    <h2 class="h2-content">Selamat Datang di Melt & Bounce ✨</h2>
+    <div class="div-logo">
+      <img src="logo.jpg" class="logo" alt="Melt & Bounce Logo">
+    </div>
+    <div style="text-align: center; background: rgba(255,255,240,0.85); backdrop-filter: blur(8px); border-radius: 2rem; padding: 1.5rem; margin: 1.5rem auto; max-width: 700px;">
+      <p style="font-size: 1.1rem; font-weight: 500;">Pancong Lumer & Minuman Jelly kekinian 🧀🍓</p>
+      <p style="margin-top: 0.75rem; color: #4B5563;">Rasakan sensasi lumer di mulut dan segarnya jelly yang bouncing!</p>
+      <a href="produk.html" style="display: inline-block; margin-top: 1.5rem; background: #F97316; color: white; padding: 0.7rem 1.8rem; border-radius: 3rem; text-decoration: none; font-weight: 600; box-shadow: 0 4px 10px rgba(249,115,22,0.3); transition: all 0.2s;">Pesan Sekarang →</a>
+    </div>
+  </main>
+</body>
+</html>

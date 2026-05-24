@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visi & Misi Melt & Bounce</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;500;600;700&display=swap" rel="stylesheet">
+  <link calss="iconlogo" rel="icon" type="image/png" href="logo.jpg">
+  <canvas id="canvas" width="64" height="64" style="display:none;"></canvas>
+
+<script>
+const img = new Image();
+img.src = "logo.jpg";
+
+img.onload = function () {
+    const canvas = document.getElementById("canvas");
+    const ctx = canvas.getContext("2d");
+
+    ctx.beginPath();
+    ctx.arc(32, 32, 32, 0, Math.PI * 2);
+    ctx.closePath();
+    ctx.clip();
+
+    ctx.drawImage(img, 0, 0, 64, 64);
+
+    const url = canvas.toDataURL("image/png");
+
+    const link = document.createElement("link");
+    link.rel = "icon";
+    link.href = url;
+
+    document.head.appendChild(link);
+};
+</script>
+</head>
+<body class="container5">
+  <div class="container-navbar">
+    <ul class="ul-navbar">
+      <li class="li-navbar"><a href="index.html" class="a-navbar">🏠 HOME</a></li>
+      <li class="li-navbar"><a href="produk.html" class="a-navbar">🍮 PRODUK</a></li>
+      <li class="li-navbar"><a href="strangota.html" class="a-navbar">👥 STRUKTUR ANGGOTA</a></li>
+      <li class="li-navbar"><a href="VM.html" class="a-navbar">🎯 VISI MISI</a></li>
+    </ul>
+  </div>
+
+  <div class="vm-container">
+    <div class="vm-card">
+      <h2 class="h2-visi">✨ VISI</h2>
+      <p class="p-visi">Menjadi pelopor dessert Pancong lumer & minuman jelly dengan kualitas terbaik yang membawakan kenikmatan pada pelanggan kami.</p>
+    </div>
+
+    <div class="vm-card">
+      <h2 class="h2-visi">🚀 MISI</h2>
+      <p class="p-visi">
+        1. Mengembangkan variasi rasa Pancong lumer & minuman jelly yang unik dan inovatif untuk memenuhi selera konsumen yang terus berkembang.<br><br>
+        2. Mengutamakan kualitas bahan produk Pancong lumer & minuman jelly agar tetap terjaga.<br><br>
+        3. Menjadi pebisnis yang sukses dengan menghasilkan berbagai varian rasa Pancong lumer & minuman jelly.
+      </p>
+    </div>
+  </div>
+
+  <div class="footer-section">
+    <div>
+      <h3 class="h3-footer">Melt & Bounce</h3>
+      <p class="p-footer">#LumerBahagia #BounceSegar</p>
+    </div>
+    <div>
+      <h3 class="h3-tc">Jelajahi</h3>
+      <ul style="list-style: none;">
+        <li class="li-navbar1"><a href="index.html" class="a-navbar1">Home</a></li>
+        <li class="li-navbar1"><a href="produk.html" class="a-navbar1">Produk</a></li>
+        <li class="li-navbar1"><a href="strangota.html" class="a-navbar1">Struktur Anggota</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="h3-footer">Instagram</h3>
+      <a href="https://www.instagram.com/melt_bounce?igsh=MXFkZ2l5ZWQydmVraQ==" class="a-ig">@melt_bounce</a>
+    </div>
+  </div>
+</body>
+</html>

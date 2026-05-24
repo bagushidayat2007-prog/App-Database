@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Struktur Anggota Melt & Bounce</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;500;600;700&display=swap" rel="stylesheet">
+
+  <link calss="iconlogo" rel="icon" type="image/png" href="logo.jpg">
+  <canvas id="canvas" width="64" height="64" style="display:none;"></canvas>
+
+<script>
+const img = new Image();
+img.src = "logo.jpg";
+
+img.onload = function () {
+    const canvas = document.getElementById("canvas");
+    const ctx = canvas.getContext("2d");
+
+    ctx.beginPath();
+    ctx.arc(32, 32, 32, 0, Math.PI * 2);
+    ctx.closePath();
+    ctx.clip();
+
+    ctx.drawImage(img, 0, 0, 64, 64);
+
+    const url = canvas.toDataURL("image/png");
+
+    const link = document.createElement("link");
+    link.rel = "icon";
+    link.href = url;
+
+    document.head.appendChild(link);
+};
+</script>
+</head>
+<body class="container2">
+  <div class="container-navbar">
+    <ul class="ul-navbar">
+      <li class="li-navbar"><a href="index.html" class="a-navbar">🏠 HOME</a></li>
+      <li class="li-navbar"><a href="produk.html" class="a-navbar">🍮 PRODUK</a></li>
+      <li class="li-navbar"><a href="strangota.html" class="a-navbar">👥 STRUKTUR ANGGOTA</a></li>
+      <li class="li-navbar"><a href="VM.html" class="a-navbar">🎯 VISI MISI</a></li>
+    </ul>
+  </div>
+
+  <div class="struktur-grid">
+    <!-- Direktur Utama -->
+    <div class="anggota-card">
+      <img src="foto3.jpeg" class="anggota-foto" alt="Bagus Maulana">
+      <div class="anggota-nama">Bagus Maulana Hidayat</div>
+      <div class="anggota-nim">19251212</div>
+      <div class="anggota-jabatan">Ketua</div>
+    </div>
+    <!-- Manager Keuangan -->
+    <div class="anggota-card">
+      <img src="foto5.jpeg" class="anggota-foto" alt="Maridel Fahrozi">
+      <div class="anggota-nama">Maridel Fahrozi</div>
+      <div class="anggota-nim">19250744</div>
+      <div class="anggota-jabatan">Anggota</div>
+    </div>
+    <!-- Humas -->
+    <div class="anggota-card">
+      <img src="foto2.jpeg" class="anggota-foto" alt="shofil Fuady">
+      <div class="anggota-nama">Shofil Fuady</div>
+      <div class="anggota-nim">19250635</div>
+      <div class="anggota-jabatan">Anggota</div>
+    </div>
+    <!-- Manager Produksi -->
+    <div class="anggota-card">
+      <img src="foto1.jpeg" class="anggota-foto" alt="Rafka Aditya">
+      <div class="anggota-nama">Rafka Aditya</div>
+      <div class="anggota-nim">19251485</div>
+      <div class="anggota-jabatan">Anggota</div>
+    </div>
+    <!-- Manager Operasional -->
+    <div class="anggota-card">
+      <img src="foto6.jpeg" class="anggota-foto" alt="Rasya Wahyu">
+      <div class="anggota-nama">Rasya Wahyu Ariyanto</div>
+      <div class="anggota-nim">19251799</div>
+      <div class="anggota-jabatan">Angota</div>
+    </div>
+
+    <div class="anggota-card">
+      <img src="foto4.jpeg" class="anggota-foto" alt="Naufal Aksa putra">
+      <div class="anggota-nama">Naufal Aksa putra</div>
+      <div class="anggota-nim">19251872</div>
+      <div class="anggota-jabatan">Anggota</div>
+    </div>
+  </div>
+  
+  <div class="footer-section">
+    <div>
+      <h3 class="h3-footer">Tentang Kami</h3>
+      <p class="p-footer">Kami adalah usaha yang mengedepankan visi & misi <br> untuk menghadirkan kebahagiaan lewat cita rasa.</p>
+    </div>
+    <div>
+      <h3 class="h3-tc">Tautan cepat</h3>
+      <ul style="list-style: none;">
+        <li class="li-navbar1"><a href="index.html" class="a-navbar1">Home</a></li>
+        <li class="li-navbar1"><a href="produk.html" class="a-navbar1">Produk</a></li>
+        <li class="li-navbar1"><a href="strangota.html" class="a-navbar1">Struktur Anggota</a></li>
+        <li class="li-navbar1"><a href="VM.html" class="a-navbar1">Visi Misi</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="h3-footer">Media Sosial</h3>
+      <a href="https://www.instagram.com/melt_bounce?igsh=MXFkZ2l5ZWQydmVraQ==" class="a-ig">📸 Follow @melt_bounce</a>
+    </div>
+  </div>
+</body>
+</html>
